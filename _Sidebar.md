@@ -1,1 +1,3 @@
-this is sidebar
+### this is sidebar
+
+how to use the sidebar
