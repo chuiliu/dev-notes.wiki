@@ -1,8 +1,7 @@
 ### this is sidebar
 
-how to use the sidebar
-how to use the sidebar
-how to use the sidebar
-how to use the sidebar
-how to use the sidebar
-how to use the sidebar
+- 目录一
+ - 子目录一
+ - 子目录二
+- 目录二
+- 目录三
